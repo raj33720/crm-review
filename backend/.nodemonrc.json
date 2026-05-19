@@ -1,0 +1,9 @@
+{
+  "watch": ["src"],
+  "ext": "js",
+  "ignore": ["src/**/*.test.js"],
+  "exec": "node",
+  "script": "src/index.js",
+  "delay": 500,
+  "verbose": true
+}
